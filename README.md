@@ -4,8 +4,8 @@ I build Minecraft plugins (Paper) and radio tools with Raspberry Pi and RTL-SDR.
 
 ## Projects
 
-- **[SentinelMC](https://github.com/Marcialkt/SentinelMC)**: all-in-one moderation suite for Paper 1.20–1.21, everything from one GUI with `/sentinel`.
-- **SDR//PI** *(coming soon)*: web panel for Raspberry Pi + RTL-SDR with a built-in terminal, reachable over Tailscale.
+- **[SentinelMC](https://github.com/Marcialkt/SentinelMC)**: all-in-one moderation suite for Paper 1.20.6–1.21, everything from one GUI with `/sentinel`.
+- **[AetherDeck](https://github.com/Marcialkt/aetherdeck)**: phone-first web panel for your HackRF or RTL-SDR on a Raspberry Pi. One-command install, private over Tailscale.
 
 ## Tech
 
